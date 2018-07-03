@@ -5,6 +5,7 @@ Segundo Celso Cunha (2008), "FALAR seria a peculiaridade expressiva própria de 
 ### Regras de formação do diminutivo
 -zinho
 -inho
+[http://www.lpeu.com.br/q/2kfab](http://www.lpeu.com.br/q/2kfab)
 
 
 
